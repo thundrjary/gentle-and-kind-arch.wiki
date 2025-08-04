@@ -1,0 +1,4 @@
+- tamgotchi/plant care: ASCII critter needs watering, feeding, sleep; cron job ages it.
+- jokes: fortune-style database, but filtered for kid-safe humor.
+- 20 Question
+- 
