@@ -36,3 +36,39 @@
 - Secret Word-of-the-Day: Picks a rare word at boot; hints drip every hour until child types the correct word.
 - Folder Escape Room: Series of nested dirs with puzzles in READMEs; solve to reach /treasure.
 - Aquarium Tycoon: Buy/sell ASCII fish, balance food cost and tank space, watch coins grow.
+- Friendship Graph
+- CLI Drum-Machine: Cursor keys toggle 8×16 grid; play loops sounds with sox.
+- Detective CLI: Generates suspect list + clues; grep logs and compare alibis to name culprit.
+- ASCII Roller Coaster: Draw track with /\ characters, physics sim runs a coaster emoji along it.
+- Mini Podcast Recorder: Press r to record 60 s monologue; saves .wav; option to email grandparents.
+- Good-News Printer: Pulls “On-This-Day happy events” via RSS; formats as newspaper column for printing.
+- ASCII Sculptor: 3-D illusion: rotate a block of # with WASD; carve voxels into shapes.
+- Spirograph
+- Treasure Map Maker
+- Geocaching
+- Nature Collection (take pictures/videos), Bug Collection, Flower Collection
+- Image FX Toy
+- Exercise Trainer/Tracker - Ascii Characters/Fun Exercises (ride bike around block, walk dog)/Kid friendly YouTube exercise videos
+- Emoji Messenger
+- Social Story Collaborator "Yes And ..."
+- Dungeon World, Social Games
+- Favorite Word Collection
+- Ascii House Builder - friends can visit
+- Ascii Text Generator
+- Simple Text to Speech
+- Merit Badge (linked to skills? sign off by parents?)
+- Bank Account, track money earned
+- Job Board (earn money, set up through parent config)
+- Coloring Page Maker -> Printer
+- Outside Games Ideas Generator
+- Inside Games Ideas Generator
+- Wish Maker
+- Ascii Doll House (Toca Boca analogue)
+- Social, Text-Based Doll House.  "A Small Empty House."  Ability to add furniture, change colors, remodel, increase the size over time, earned through earning merit badges or one of the other high-value apps, like eating something new.  Player gets to go to a store and choose different things.  They can receive gifts.  They can give gifts.  In this way, it's all in the imagination, but the description of their house becomes more elaborate.  "A cozy, white, cottage with daisies in the front.  The house has two rooms.  The living room has a floral couch and a fireplace with a cat sleeping on a rug.  The bedroom is a jungle with a hammock."  They can interact with it in different ways.  They can have storage of different items they can give to friends.  Maybe the cat is interactive and needs fed.  They can "walk" around with different contextual commands "Go inside.", "Sit on the front porch."  "Visit a friend's house."  "Visit Mom's house."
+- Pokedex
+- Pixel Quilt Collab: Siblings fill 8×8 blocks; nightly cron stitches them into one giant ANSI quilt.
+- Diary
+- Lemonade Stand
+- Food Thesaurus (What foods go well with each other)
+- Imagination-based Encyclopedia using LLM agents.  Instead of explaining, it offers choices to interact and learn about things based off their choices.
+
