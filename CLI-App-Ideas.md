@@ -1,4 +1,38 @@
 - tamgotchi/plant care: ASCII critter needs watering, feeding, sleep; cron job ages it.
 - jokes: fortune-style database, but filtered for kid-safe humor.
 - 20 Question
-- 
+- Choose-your-own-adventure: Text engine reads markdown scenes, branches on numbered input.
+- ASCII Art Studio
+- Music Box: beep or sox play -n synth to teach note frequencies.
+- Memory Flip Cards: Reveal two coordinates; match emojis hidden in an array.
+- Story Dice: Roll ASCII dice with nouns, verbs, settings for creative prompts.
+- Weather-Watcher: Parse NOAA API, ask child to dress ASCII character correctly.
+- Pixel Painter: 16-color 8×8 grid editable with arrow keys + spacebar.
+- Mad-Libs Generator: Prompt for nouns/verbs, inject into template, print story.
+- Ciphers & Codes: Encode message with Caesar or Vigenère; sibling decodes it.
+- Command-Line Chef: Random recipe appears; child presses keys to “mix”, “bake”, “taste”.
+- Emotion Diary: Emoji scale; logs mood, graphs trend with gnuplot.
+- Treasure Hunt Across Folders: Hints embedded in file names; navigating cd tree uncovers prize.
+- ASCII Marble Run: Tilt maze with arrow keys; marble rolls obeying simple gravity physics.
+- ASCII Bowling: Ten-frame scoring; random pin layouts; inputs are “left spin / power”.
+- ASCII Kaleidoscope: Pipes keyboard strokes into rotating matrix of characters.
+- Playlist Dice: Roll to pick random song from offline stash; encourages varied listening.
+- Rhythm Games
+- Pizza Builder
+- Detective/Clue games
+- Wordle
+- Play/Movie Script Maker (formats text like screenplay, allow print)
+- Reading Tracker, social
+- Easy Color Theme Changer
+- TTS Parrot Reminder
+- Various Clocks/Timers/Stopwatches with color effects
+- Foods I've Tried Journal (encourage food exploration)
+- Peaceful Music and Sounds for winding down/bedtime
+- Send Message to President/Governor/Mayor
+- "Before I Grow Up" Bucket List
+- Random Fun Skill (Text Explanation, YouTube video)
+- Virtual Zoo Keeper: ASCII habitats where feeding and cleaning keep animals lively; neglect makes cages dirty.
+- Pixel Fireworks Designer: Lets kids plant pixel “charges” on a grid, then watch a timed ASCII firework show.
+- Secret Word-of-the-Day: Picks a rare word at boot; hints drip every hour until child types the correct word.
+- Folder Escape Room: Series of nested dirs with puzzles in READMEs; solve to reach /treasure.
+- Aquarium Tycoon: Buy/sell ASCII fish, balance food cost and tank space, watch coins grow.
